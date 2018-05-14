@@ -5,10 +5,10 @@
 - Report of all machines (GET) `http://localhost:43453/api/cars`
 
 - Details on one machine (GET) `http://localhost:43453/api/cars/{carId}`
- (GET) `http://localhost:43453/api/cars/5`
+  (GET) `http://localhost:43453/api/cars/5`
  
 - Delete the car (DELETE) `http://localhost:43453/api/cars/{carId}`
- (DELETE) `http://localhost:43453/api/cars/1`
+  (DELETE) `http://localhost:43453/api/cars/1`
  
 - Add the car (POST) `http://localhost:43453/api/cars`
 Example 1:
@@ -27,7 +27,8 @@ Example 2:
 
 ## Parking
 
-- Number of available seats (GET) `http://localhost:43453/api/parking/freeplaces`
+- Number of available seats 
+  (GET) `http://localhost:43453/api/parking/freeplaces`
 
 - Number of occupied posts (GET) `http://localhost:43453/api/parking/occupiedplaces`
 
@@ -38,7 +39,7 @@ Example 2:
 - View Transactions.log (GET) `http://localhost:43453/api/transactions/file`
 
 - Make the last minute transaction (GET) `http://localhost:43453/api/transactions/time/{Last n-seconds}`
- (GET) `http://localhost:43453/api/transactions/time/1`
+  (GET) `http://localhost:43453/api/transactions/time/1`
 
 - Make a transaction for the last minute on one particular machine (GET) `http://localhost:43453/api/transactions/car/{carId}/time/{Last n-seconds}`
  (GET) `http://localhost:43453/api/transactions/car/5/time/1`
