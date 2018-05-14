@@ -34,7 +34,7 @@ Example 2:
 > {
 >     "Id": 12,
 >     "Balance": 50,
->     "Type": Motorcycle
+>     "Type": "Motorcycle"
 > }
 
 
