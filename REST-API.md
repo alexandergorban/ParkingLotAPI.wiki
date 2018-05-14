@@ -20,21 +20,21 @@
  
 - Add the car 
 
-(POST) `http://localhost:43453/api/cars`
+  (POST) `http://localhost:43453/api/cars`
 
 Example 1:
 > {
->     Id: 11,
->     Balance: 50,
->     Type: 2
+>     "Id": 11,
+>     "Balance": 50,
+>     "Type": 2
 > }
 
 Example 2:
 
 > {
->     Id: 12,
->     Balance: 50,
->     Type: Motorcycle
+>     "Id": 12,
+>     "Balance": 50,
+>     "Type": Motorcycle
 > }
 
 
@@ -78,7 +78,7 @@ Example 2:
 Example:
 
 > {
->     Id: 1,
->     Balance: 5000
+>     "Id": 1,
+>     "Balance": 5000
 > }
 
