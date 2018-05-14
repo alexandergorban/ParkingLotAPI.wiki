@@ -4,13 +4,19 @@
 
 - Report of all machines (GET) `http://localhost:43453/api/cars`
 
-- Details on one machine (GET) `http://localhost:43453/api/cars/{carId}`
+- Details on one machine 
+
+  (GET) `http://localhost:43453/api/cars/{carId}`
   (GET) `http://localhost:43453/api/cars/5`
  
-- Delete the car (DELETE) `http://localhost:43453/api/cars/{carId}`
+- Delete the car 
+
+  (DELETE) `http://localhost:43453/api/cars/{carId}`
   (DELETE) `http://localhost:43453/api/cars/1`
  
-- Add the car (POST) `http://localhost:43453/api/cars`
+- Add the car 
+
+(POST) `http://localhost:43453/api/cars`
 Example 1:
 `{`
     `Id: 11,`
